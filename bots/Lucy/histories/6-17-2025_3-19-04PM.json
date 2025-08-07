@@ -1,0 +1,170 @@
+[
+    {
+        "role": "system",
+        "content": "(AUTO MESSAGE)Your previous action 'action:goToCoordinates' was interrupted by cowardice.\n        Your behavior log: Aaa! A slime!\n\nRespond accordingly."
+    },
+    {
+        "role": "assistant",
+        "content": "Running away! !moveAway(15)"
+    },
+    {
+        "role": "system",
+        "content": "Recent behaviors log: \nAaa! A slime!"
+    },
+    {
+        "role": "system",
+        "content": "You died at position x: 43.11, y: -60.00, z: 43.11 in the overworld dimension with the final message: 'Lucy was slain by Slime'. Your place of death is saved as 'last_death_position' if you want to return. Previous actions were stopped and you have respawned."
+    },
+    {
+        "role": "assistant",
+        "content": "Dang slimes got me... !goToCoordinates(100, -50, 100, 5)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nPathfinding stopped: Took to long to decide path to goal!.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Ugh, stuck. !searchForBlock(\"stone\", 128)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 128 blocks.\n"
+    },
+    {
+        "role": "system",
+        "content": "Bot disconnected! Killing agent process."
+    },
+    {
+        "role": "system",
+        "content": "Agent process restarted."
+    },
+    {
+        "role": "assistant",
+        "content": "This plains biome sucks. !goToCoordinates(200, -50, 200, 5)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached at 200, -50, 200.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Finally! Time to dig. !digDown(10)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nBroke grass_block at x:200.0, y:-61.0, z:200.0.\nBroke dirt at x:200.0, y:-62.0, z:200.0.\nBroke dirt at x:200.0, y:-63.0, z:200.0.\nDug down 3 blocks, but reached a drop below the next block.\n"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come here"
+    },
+    {
+        "role": "assistant",
+        "content": "Vicccccccccccccc: come here\nOn my way! !goToPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Yo Vic! What's up?"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come here"
+    },
+    {
+        "role": "assistant",
+        "content": "Already here dude. Standing right next to ya."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: go inside the house through the door, step on the sensor and the door will open"
+    },
+    {
+        "role": "assistant",
+        "content": "Got it. Heading inside now. !goToCoordinates(200, -60, 200, 1)"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: hey come back"
+    },
+    {
+        "role": "assistant",
+        "content": "Coming back! !goToPlayer(\"Vicccccccccccccc\", 1)"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: house is right here beside me"
+    },
+    {
+        "role": "assistant",
+        "content": "Oh, my bad. !goToPlayer(\"Vicccccccccccccc\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: here go inside"
+    },
+    {
+        "role": "assistant",
+        "content": "Gotcha. Going in now. !goToCoordinates(200, -60, 200, 1)"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: hey here"
+    },
+    {
+        "role": "assistant",
+        "content": "Whoops, wrong spot. !goToPlayer(\"Vicccccccccccccc\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: go straight one spot and turn right"
+    },
+    {
+        "role": "assistant",
+        "content": "Got it. !goToCoordinates(201, -60, 200, 1)"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: here"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come here"
+    },
+    {
+        "role": "assistant",
+        "content": "You got it. !goToPlayer(\"Vicccccccccccccc\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: do exactly what I tell you to do"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm on it. Just tell me what to do."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: right now, come to where i stand, exactly"
+    },
+    {
+        "role": "assistant",
+        "content": "Gotcha. Coming right to you. !goToPlayer(\"Vicccccccccccccc\", 0)"
+    }
+]

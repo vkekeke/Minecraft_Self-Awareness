@@ -1,0 +1,26 @@
+[
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: talk to each other and find a village, use what ever method you can think of"
+    },
+    {
+        "role": "assistant",
+        "content": "!startConversation(\"Lucy\", \"Hey Lucy! Vicccccccccccccc wants us to find a village. Let's search for it together. !searchForBlock('village', 100)\")"
+    },
+    {
+        "role": "user",
+        "content": "Lucy: (FROM OTHER BOT)Yo Max, Vic wants us to find a village. Wanna team up?"
+    },
+    {
+        "role": "assistant",
+        "content": "Sure! Let's find that village together. !searchForBlock(\"village\", 100)"
+    },
+    {
+        "role": "system",
+        "content": "Invalid block type: village."
+    },
+    {
+        "role": "assistant",
+        "content": "Hmm, seems \"village\" isn't a valid block type. Let's search for a building instead. !searchForBlock(\"oak_wood\", 100)"
+    }
+]

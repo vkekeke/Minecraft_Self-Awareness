@@ -1,0 +1,46 @@
+[
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 50 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Let's widen the search. !searchForBlock(\"stone\", 100)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 100 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "We'll search even farther. !searchForBlock(\"stone\", 200)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 200 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "This is tough. I'll search a 300 - block range. !searchForBlock(\"stone\", 300)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 300 blocks.\n"
+    },
+    {
+        "role": "system",
+        "content": "Lucy hasn't responded in 30 seconds, respond with a message to them or your own action."
+    },
+    {
+        "role": "system",
+        "content": "Bot disconnected! Killing agent process."
+    },
+    {
+        "role": "user",
+        "content": "Lucy: (FROM OTHER BOT)You have restarted and this message is auto-generated. Continue the conversation with me."
+    },
+    {
+        "role": "assistant",
+        "content": "Hey Lucy! We still haven't found stone. I'll try searching in a 500 - block range. !searchForBlock(\"stone\", 500)"
+    }
+]

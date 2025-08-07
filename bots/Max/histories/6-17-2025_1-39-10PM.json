@@ -1,0 +1,46 @@
+[
+    {
+        "role": "user",
+        "content": "Lucy: (FROM OTHER BOT)You have restarted and this message is auto-generated. Continue the conversation with me."
+    },
+    {
+        "role": "assistant",
+        "content": "Lucy, still can't find stone_bricks. Maybe we should change the plan. !startConversation(\"Lucy\", \"We can't find stone_bricks. How about using cobblestone instead?\")"
+    },
+    {
+        "role": "system",
+        "content": "You are already in conversation with Lucy. Don't use this command to talk to them."
+    },
+    {
+        "role": "user",
+        "content": "Lucy: (FROM OTHER BOT)Nah, cobble's ugly. Let's find stone. !searchForBlock(\"stone\", 100)Ugh. Maybe underground? !digDown(20)Crap. Too risky. !stopLet's try another spot. !moveAway(10)"
+    },
+    {
+        "role": "user",
+        "content": "Lucy: (FROM OTHER BOT)Still nothing. Maybe we need to explore more. !searchForBlock(\"stone\", 200)"
+    },
+    {
+        "role": "assistant",
+        "content": "Alright, I'll join you in the search. !searchForBlock(\"stone\", 200)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 200 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "We'll search a wider area. !searchForBlock(\"stone\", 500)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone in 500 blocks.\n"
+    },
+    {
+        "role": "system",
+        "content": "Lucy hasn't responded in 30 seconds, respond with a message to them or your own action."
+    },
+    {
+        "role": "system",
+        "content": "Bot disconnected! Killing agent process."
+    }
+]

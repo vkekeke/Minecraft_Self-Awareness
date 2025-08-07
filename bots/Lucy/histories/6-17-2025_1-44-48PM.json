@@ -1,0 +1,98 @@
+[
+    {
+        "role": "system",
+        "content": "Respond with hello world and your name"
+    },
+    {
+        "role": "assistant",
+        "content": "Hey world, I'm Lucy!"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come to me"
+    },
+    {
+        "role": "assistant",
+        "content": "On my way! !goToPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Hey Vic! What's up?"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: follow me"
+    },
+    {
+        "role": "assistant",
+        "content": "Got it! !followPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: kill me a cow"
+    },
+    {
+        "role": "assistant",
+        "content": "Alright, I'll find a cow. !searchForEntity(\"cow\", 50)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nFound cow 14.168012673901098 blocks away.\nYou have reached at -140.98075368383394, -60, 39.97184744676119.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Got one! !attack(\"cow\", true)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nSuccessfully killed cow.\nPicked up 0 items.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Got beef for ya! !givePlayer(\"Vicccccccccccccc\", \"beef\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n-60\nDiscarded 1 beef.\nVicccccccccccccc received beef.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Here ya go!"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: tell me a joke lucy"
+    },
+    {
+        "role": "assistant",
+        "content": "Why did the creeper go to therapy?  \n'Cause it had too much TNTsion! *ba dum tss"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: hahahahahaha"
+    },
+    {
+        "role": "assistant",
+        "content": "Glad ya liked it! *grins"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: so do you know how to build a nice dirt mension?"
+    },
+    {
+        "role": "assistant",
+        "content": "Dirt mansion? Easy! Watch this. !newAction(\"Build a fancy dirt mansion with 4 walls, 3 blocks high, and a roof.\")"
+    },
+    {
+        "role": "system",
+        "content": "Agent wrote this code: \n```\nconst pos = world.getPosition(bot);\nconst width = 5;\nconst depth = 5;\nconst height = 3;\n\n// Build walls\nfor (let y = 0; y < height; y++) {\n    for (let x = -width/2; x <= width/2; x++) {\n        await skills.placeBlock(bot, 'dirt', pos.x + x, pos.y + y, pos.z - depth/2);\n        await skills.placeBlock(bot, 'dirt', pos.x + x, pos.y + y, pos.z + depth/2);\n    }\n    for (let z = -depth/2; z <= depth/2; z++) {\n        await skills.placeBlock(bot, 'dirt', pos.x - width/2, pos.y + y, pos.z + z);\n        await skills.placeBlock(bot, 'dirt', pos.x + width/2, pos.y + y, pos.z + z);\n    }\n}\n\n// Build roof\nfor (let x = -width/2; x <= width/2; x++) {\n    for (let z = -depth/2; z <= depth/2; z++) {\n        await skills.placeBlock(bot, 'dirt', pos.x + x, pos.y + height, pos.z + z);\n    }\n}```\nCode Output:\nAction output is very long (3263 chars) and has been shortened.\n\n          First outputs:\nPlaced dirt at (-140, -60, 45).\nPlaced dirt at (-140, -60, 50).\nPlaced dirt at (-139, -60, 45).\nPlaced dirt at (-139, -60, 50).\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDo\n...skipping many lines.\nFinal outputs:\n  have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nDon't have any dirt to place.\nCode finished.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Oops... ran outta dirt mid-build! *scratches head* !collectBlocks(\"dirt\", 64)"
+    }
+]

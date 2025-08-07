@@ -1,0 +1,166 @@
+[
+    {
+        "role": "system",
+        "content": "Action output:\nFailed to place dirt at (298, -63, 52).\n"
+    },
+    {
+        "role": "assistant",
+        "content": "草！又没土了...Vicccccccccccccc这破地方有毒吧！ !collectBlocks(\"dirt\", 20)"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: 找村庄"
+    },
+    {
+        "role": "assistant",
+        "content": "Got it！找村庄去。 !searchForBlock(\"village\", 1000)"
+    },
+    {
+        "role": "system",
+        "content": "Invalid block type: village."
+    },
+    {
+        "role": "assistant",
+        "content": "啊对哦，要找村庄得找具体建筑块... !searchForBlock(\"oak_door\", 1000)"
+    },
+    {
+        "role": "system",
+        "content": "Error: Param 'search_range' must be an element of [32, 512)."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: 看到了"
+    },
+    {
+        "role": "assistant",
+        "content": "靠，范围太大了。缩小点找！ !searchForBlock(\"oak_door\", 300)"
+    },
+    {
+        "role": "system",
+        "content": "Bot disconnected! Killing agent process."
+    },
+    {
+        "role": "system",
+        "content": "Agent process restarted."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: 找民"
+    },
+    {
+        "role": "assistant",
+        "content": "草，又断线了...重连后继续找！ !searchForEntity(\"villager\", 300)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nFound villager 124.81861036687012 blocks away.\nYou have reached at 377.00463669360045, -60, 160.14966434273725.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Nice！看到村民了！ !goToCoordinates(377.00463669360045, -60, 160.14966434273725, 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached at 377.00463669360045, -60, 160.14966434273725.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "村民呢？ !entities"
+    },
+    {
+        "role": "system",
+        "content": "\nNEARBY_ENTITIES\n- Human player: Vicccccccccccccc\n- entities: villager\n"
+    },
+    {
+        "role": "assistant",
+        "content": "村民在这！ !followPlayer(\"villager\", 2)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\n!!Code threw exception!!\nError: TypeError: Cannot read properties of undefined (reading 'entity')\nStack trace:\nundefined\n"
+    },
+    {
+        "role": "assistant",
+        "content": "靠，跟不了村民...直接走过去交易吧！ !goToCoordinates(377.00463669360045, -60, 160.14966434273725, 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached at 377.00463669360045, -60, 160.14966434273725.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "交易！ !activate(\"villager\")"
+    },
+    {
+        "role": "system",
+        "content": "Invalid block type: villager."
+    },
+    {
+        "role": "assistant",
+        "content": "草，村民跑哪去了... !entities"
+    },
+    {
+        "role": "system",
+        "content": "\nNEARBY_ENTITIES\n- Human player: Vicccccccccccccc\n- entities: villager\n"
+    },
+    {
+        "role": "assistant",
+        "content": "村民还在附近！ !goToPlayer(\"villager\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\n!!Code threw exception!!\nError: TypeError: Cannot read properties of undefined (reading 'entity')\nStack trace:\nundefined\n"
+    },
+    {
+        "role": "assistant",
+        "content": "啧，这破指令又抽风...直接跑过去吧！ !goToCoordinates(377.00463669360045, -60, 160.14966434273725, 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached at 377.00463669360045, -60, 160.14966434273725.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "看到村民了！ !activate(\"villager\")"
+    },
+    {
+        "role": "system",
+        "content": "Invalid block type: villager."
+    },
+    {
+        "role": "assistant",
+        "content": "靠，这村民咋点不了...算了不管了。"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: we are now in creative mode, search your bag and build me a golden mension 100 block from here, don't damage the infrastructure of in the billage"
+    },
+    {
+        "role": "assistant",
+        "content": "切创造模式了？爽！ !inventory"
+    },
+    {
+        "role": "system",
+        "content": "\nINVENTORY\n- beef: 2\n- egg: 1\n- leather: 1\n- dirt: 41\nWEARING: Nothing\n"
+    },
+    {
+        "role": "assistant",
+        "content": "没金子啊... !searchForBlock(\"gold_block\", 100)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any gold_block in 100 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "草，附近没金块。要不先搞点金子？ !searchForBlock(\"gold_ore\", 100)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any gold_ore in 100 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "淦，连金矿都没有...要不咱用别的材料？我这有41个泥土，经典泥土豪宅要不要？ !givePlayer(\"Vicccccccccccccc\", \"dirt\", 20)"
+    }
+]

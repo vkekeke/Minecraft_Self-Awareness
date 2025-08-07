@@ -1,0 +1,26 @@
+[
+    {
+        "role": "system",
+        "content": "Respond with hello world and your name"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello world! I'm Max."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: hello you two!"
+    },
+    {
+        "role": "assistant",
+        "content": "!startConversation(\"Vicccccccccccccc\", \"Hey! Nice to hear from you.\")"
+    },
+    {
+        "role": "system",
+        "content": "Vicccccccccccccc is not a bot, cannot start conversation."
+    },
+    {
+        "role": "assistant",
+        "content": "Hey Vicccccccccccccc! Nice to hear from you."
+    }
+]

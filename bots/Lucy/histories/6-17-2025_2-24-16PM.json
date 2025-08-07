@@ -1,0 +1,22 @@
+[
+    {
+        "role": "system",
+        "content": "Action output:\nStayed for 10.027 seconds.\n"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: build a gold mension, first you mine the gold blocks in front of you"
+    },
+    {
+        "role": "assistant",
+        "content": "开搞！ !collectBlocks(\"gold_block\", 10)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCollected 10 gold_block.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Got the gold! Now building mansion. !newAction(\"Build a gold mansion starting at current position\")"
+    }
+]

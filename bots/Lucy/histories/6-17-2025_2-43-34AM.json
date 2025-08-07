@@ -1,0 +1,162 @@
+[
+    {
+        "role": "system",
+        "content": "Respond with hello world and your name"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello world! I'm Lucy."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: hello lucy how are you"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing great Vicccccccccccccc! How about you?"
+    },
+    {
+        "role": "system",
+        "content": "Bot disconnected! Killing agent process."
+    },
+    {
+        "role": "system",
+        "content": "Respond with hello world and your name"
+    },
+    {
+        "role": "system",
+        "content": "Respond with hello world and your name"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello world! I'm Lucy."
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come here"
+    },
+    {
+        "role": "assistant",
+        "content": "On my way! !goToPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Hey Vicccccccccccccc, I'm here!"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come here"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm already here with you Vicccccccccccccc! "
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: come here"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm right beside you! "
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: i mean come here this new place where i standing"
+    },
+    {
+        "role": "assistant",
+        "content": "On my way! !goToPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Here I am at your new spot, Vicccccccccccccc!"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: i mean come here this new place where i standing"
+    },
+    {
+        "role": "assistant",
+        "content": "On my way again! !goToPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm here at your new place!"
+    },
+    {
+        "role": "user",
+        "content": "Vicccccccccccccc: bring me any block"
+    },
+    {
+        "role": "assistant",
+        "content": "I'll look for a block to bring you. !searchForBlock(\"dirt\", 20)"
+    },
+    {
+        "role": "system",
+        "content": "Error: Param 'search_range' must be an element of [32, 512)."
+    },
+    {
+        "role": "assistant",
+        "content": "Oops, I'll try again. !searchForBlock(\"dirt\", 32)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nFound dirt at (55, -62, 0). Navigating...\nYou have reached at 55, -62, 0.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I've found the dirt! Now I'll collect it. !collectBlocks(\"dirt\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCollected 1 dirt.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I've got a dirt block. I'll bring it to you. !goToPlayer(\"Vicccccccccccccc\", 3)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm back with the dirt block. !givePlayer(\"Vicccccccccccccc\", \"dirt\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n-61\nYou do not have any dirt to discard.\nFailed to give dirt to Vicccccccccccccc, it was never received.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "That didn't work. I'll try to collect more dirt and give it again. !collectBlocks(\"dirt\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCollected 1 dirt.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I've got another dirt block. Let's try giving it again. !givePlayer(\"Vicccccccccccccc\", \"dirt\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n-60\nYou do not have any dirt to discard.\nFailed to give dirt to Vicccccccccccccc, it was never received.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Still no luck. I'll collect one more and keep trying. !collectBlocks(\"dirt\", 1)"
+    }
+]

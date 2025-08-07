@@ -1,0 +1,26 @@
+[
+    {
+        "role": "system",
+        "content": "Lucy hasn't responded in 30 seconds, respond with a message to them or your own action."
+    },
+    {
+        "role": "system",
+        "content": "Bot disconnected! Killing agent process."
+    },
+    {
+        "role": "user",
+        "content": "Lucy: (FROM OTHER BOT)You have restarted and this message is auto-generated. Continue the conversation with me."
+    },
+    {
+        "role": "assistant",
+        "content": "Hey Lucy, still no luck finding oak_wood in a 500 - block range. Let's try a different block type. !searchForBlock(\"stone_bricks\", 100)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCould not find any stone_bricks in 100 blocks.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I'll search a wider area. !searchForBlock(\"stone_bricks\", 200)"
+    }
+]

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+*.log
+*.a
+*.o
+*.zip
+*.tar.gz
+.vscode/
+.DS_Store
+*.exe
+*.out

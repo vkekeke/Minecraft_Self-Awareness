@@ -1,0 +1,26 @@
+[
+    {
+        "role": "system",
+        "content": "Action output:\nCollected 1 dirt.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "I've got another dirt. I'll give it a shot one more time. !givePlayer(\"Vicccccccccccccc\", \"dirt\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nYou have reached Vicccccccccccccc.\n-60\nYou do not have any dirt to discard.\nFailed to give dirt to Vicccccccccccccc, it was never received.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "This is frustrating. I'll collect some more and keep at it. !collectBlocks(\"dirt\", 1)"
+    },
+    {
+        "role": "system",
+        "content": "Action output:\nCollected 1 dirt.\n"
+    },
+    {
+        "role": "assistant",
+        "content": "Here goes another try. !givePlayer(\"Vicccccccccccccc\", \"dirt\", 1)"
+    }
+]
